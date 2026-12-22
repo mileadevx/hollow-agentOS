@@ -20,7 +20,7 @@ jobs:
   # ---------------------------------------------------------------------------
   unit-tests:
     name: Unit Tests
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
       - name: Checkout repository
@@ -59,7 +59,7 @@ jobs:
   # ---------------------------------------------------------------------------
   integration-tests:
     name: Integration Tests
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     needs: unit-tests
 
     steps:
@@ -137,7 +137,7 @@ jobs:
   # ---------------------------------------------------------------------------
   docker-smoke-test:
     name: Docker smoke test (Linux, no GPU)
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
       - name: Checkout repository
@@ -204,7 +204,7 @@ jobs:
   # ---------------------------------------------------------------------------
   lint:
     name: Lint
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
       - name: Checkout repository
