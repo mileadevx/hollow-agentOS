@@ -21,7 +21,7 @@ env:
 jobs:
   build-and-push:
     name: Build & push (api)
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     permissions:
       contents: read
@@ -71,7 +71,7 @@ jobs:
 
   build-and-push-store:
     name: Build & push (store)
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     permissions:
       contents: read
